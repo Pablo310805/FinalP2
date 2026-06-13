@@ -1,0 +1,149 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\18492\\Desktop\\ITLA\\ProyectoFinal\\Login\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9A32E6EA-F9B7-B3E2-79FA-74A848A7D2D5}|Capa_Datos\\Capa_Datos.csproj|c:\\users\\18492\\desktop\\itla\\proyectofinal\\login\\capa_datos\\dataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A32E6EA-F9B7-B3E2-79FA-74A848A7D2D5}|Capa_Datos\\Capa_Datos.csproj|solutionrelative:capa_datos\\dataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D6599C-85F2-4086-A125-5659E2ECA635}|Login\\Presentacion.csproj|c:\\users\\18492\\desktop\\itla\\proyectofinal\\login\\login\\ventas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37D6599C-85F2-4086-A125-5659E2ECA635}|Login\\Presentacion.csproj|solutionrelative:login\\ventas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D6599C-85F2-4086-A125-5659E2ECA635}|Login\\Presentacion.csproj|c:\\users\\18492\\desktop\\itla\\proyectofinal\\login\\login\\reportes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37D6599C-85F2-4086-A125-5659E2ECA635}|Login\\Presentacion.csproj|solutionrelative:login\\reportes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D6599C-85F2-4086-A125-5659E2ECA635}|Login\\Presentacion.csproj|c:\\users\\18492\\desktop\\itla\\proyectofinal\\login\\login\\registrarse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37D6599C-85F2-4086-A125-5659E2ECA635}|Login\\Presentacion.csproj|solutionrelative:login\\registrarse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D6599C-85F2-4086-A125-5659E2ECA635}|Login\\Presentacion.csproj|c:\\users\\18492\\desktop\\itla\\proyectofinal\\login\\login\\productos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37D6599C-85F2-4086-A125-5659E2ECA635}|Login\\Presentacion.csproj|solutionrelative:login\\productos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D6599C-85F2-4086-A125-5659E2ECA635}|Login\\Presentacion.csproj|c:\\users\\18492\\desktop\\itla\\proyectofinal\\login\\login\\principal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37D6599C-85F2-4086-A125-5659E2ECA635}|Login\\Presentacion.csproj|solutionrelative:login\\principal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D6599C-85F2-4086-A125-5659E2ECA635}|Login\\Presentacion.csproj|c:\\users\\18492\\desktop\\itla\\proyectofinal\\login\\login\\inicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37D6599C-85F2-4086-A125-5659E2ECA635}|Login\\Presentacion.csproj|solutionrelative:login\\inicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17DEA17B-F485-83F4-3975-7931B37919D8}|CapaNegocio\\CapaNegocio.csproj|c:\\users\\18492\\desktop\\itla\\proyectofinal\\login\\capanegocio\\logica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17DEA17B-F485-83F4-3975-7931B37919D8}|CapaNegocio\\CapaNegocio.csproj|solutionrelative:capanegocio\\logica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Registrarse.cs",
+              "DocumentMoniker": "C:\\Users\\18492\\Desktop\\ITLA\\ProyectoFinal\\Login\\Login\\Registrarse.cs",
+              "RelativeDocumentMoniker": "Login\\Registrarse.cs",
+              "ToolTip": "C:\\Users\\18492\\Desktop\\ITLA\\ProyectoFinal\\Login\\Login\\Registrarse.cs",
+              "RelativeToolTip": "Login\\Registrarse.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T19:52:59.939Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Productos.cs",
+              "DocumentMoniker": "C:\\Users\\18492\\Desktop\\ITLA\\ProyectoFinal\\Login\\Login\\Productos.cs",
+              "RelativeDocumentMoniker": "Login\\Productos.cs",
+              "ToolTip": "C:\\Users\\18492\\Desktop\\ITLA\\ProyectoFinal\\Login\\Login\\Productos.cs",
+              "RelativeToolTip": "Login\\Productos.cs",
+              "ViewState": "AgIAAGcAAAAAAAAAAADwvzoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T19:50:41.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Principal.cs",
+              "DocumentMoniker": "C:\\Users\\18492\\Desktop\\ITLA\\ProyectoFinal\\Login\\Login\\Principal.cs",
+              "RelativeDocumentMoniker": "Login\\Principal.cs",
+              "ToolTip": "C:\\Users\\18492\\Desktop\\ITLA\\ProyectoFinal\\Login\\Login\\Principal.cs",
+              "RelativeToolTip": "Login\\Principal.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAgwBYAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T19:49:41.414Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Inicio.cs",
+              "DocumentMoniker": "C:\\Users\\18492\\Desktop\\ITLA\\ProyectoFinal\\Login\\Login\\Inicio.cs",
+              "RelativeDocumentMoniker": "Login\\Inicio.cs",
+              "ToolTip": "C:\\Users\\18492\\Desktop\\ITLA\\ProyectoFinal\\Login\\Login\\Inicio.cs",
+              "RelativeToolTip": "Login\\Inicio.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T19:49:00.072Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Logica.cs",
+              "DocumentMoniker": "C:\\Users\\18492\\Desktop\\ITLA\\ProyectoFinal\\Login\\CapaNegocio\\Logica.cs",
+              "RelativeDocumentMoniker": "CapaNegocio\\Logica.cs",
+              "ToolTip": "C:\\Users\\18492\\Desktop\\ITLA\\ProyectoFinal\\Login\\CapaNegocio\\Logica.cs",
+              "RelativeToolTip": "CapaNegocio\\Logica.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAADwvygAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-22T00:37:25.323Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DataAccess.cs",
+              "DocumentMoniker": "C:\\Users\\18492\\Desktop\\ITLA\\ProyectoFinal\\Login\\Capa_Datos\\DataAccess.cs",
+              "RelativeDocumentMoniker": "Capa_Datos\\DataAccess.cs",
+              "ToolTip": "C:\\Users\\18492\\Desktop\\ITLA\\ProyectoFinal\\Login\\Capa_Datos\\DataAccess.cs",
+              "RelativeToolTip": "Capa_Datos\\DataAccess.cs",
+              "ViewState": "AgIAAMMAAAAAAAAAAAAIwBcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-22T00:14:07.642Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Reportes.cs",
+              "DocumentMoniker": "C:\\Users\\18492\\Desktop\\ITLA\\ProyectoFinal\\Login\\Login\\Reportes.cs",
+              "RelativeDocumentMoniker": "Login\\Reportes.cs",
+              "ToolTip": "C:\\Users\\18492\\Desktop\\ITLA\\ProyectoFinal\\Login\\Login\\Reportes.cs",
+              "RelativeToolTip": "Login\\Reportes.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwBAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T19:53:26.01Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Ventas.cs",
+              "DocumentMoniker": "C:\\Users\\18492\\Desktop\\ITLA\\ProyectoFinal\\Login\\Login\\Ventas.cs",
+              "RelativeDocumentMoniker": "Login\\Ventas.cs",
+              "ToolTip": "C:\\Users\\18492\\Desktop\\ITLA\\ProyectoFinal\\Login\\Login\\Ventas.cs",
+              "RelativeToolTip": "Login\\Ventas.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwBsAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T19:54:22.614Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
